@@ -74,6 +74,14 @@ Una riga per scadenza, non per cliente. I giorni di preavviso sono una riga dent
 
 Serve n8n: gratuito in self-host (Docker) oppure 14 giorni di prova su n8n.io. Tutti i dettagli, i problemi comuni e le soluzioni sono nei README dei singoli workflow.
 
+## Ti avviso quando ne esce uno nuovo
+
+I tre workflow qui sopra restano gratis e senza registrazione: scarichi il JSON e li usi, oggi e fra sei mesi.
+
+Se vuoi sapere quando ne pubblico di nuovi, lo stesso workflow lead-gen sta anche su Gumroad come download gratuito. Lasci l'email, scarichi, e i prossimi ti arrivano senza che tu debba ricontrollare questa pagina.
+
+Download gratuito: https://dabiengineer.gumroad.com/l/lead-gen-gratis
+
 ## Vuoi gli altri 9?
 
 Questi sono 3 workflow gratuiti. Il pack "Automazioni n8n pronte all'uso, in italiano" ne contiene altri 9: follow-up automatico post-form, promemoria pagamenti, report KPI settimanale, sync CRM-Sheet, preventivi automatici, onboarding clienti, monitoraggio menzioni, content repurposing e backup automatico. Più 32 prompt AI in italiano e la guida setup completa.
@@ -142,6 +150,14 @@ Chasing clients for the same documents every month is not advisory work, it is a
 Setup: download `03-scadenzario-solleciti.json`, import it, create a Google Sheet with a `Scadenze` tab and the headers listed in `README-03-scadenzario-solleciti.md`, connect Google Sheets, Gmail and Telegram, replace the 3 variables in the Code node and the chat id in the Telegram node, then activate it. One row per deadline, not per client. The reminder windows are one line inside the Code node, 10 and 3 days by default.
 
 You need n8n: free when self-hosted with Docker, or a 14-day trial on n8n.io. Full setup notes and common fixes are in each workflow README.
+
+### Hear about the next ones
+
+The three workflows above stay free and need no sign-up: download the JSON and use it.
+
+If you want to know when new ones land, the lead-gen workflow is also on Gumroad as a free download. Leave your email, grab it, and the next ones reach you without checking back here.
+
+Free download: https://dabiengineer.gumroad.com/l/lead-gen-gratis
 
 ### More workflows
 
