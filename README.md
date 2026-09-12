@@ -1,4 +1,4 @@
-> Versione italiana qui sotto. **English version at the end of this page.**
+> Versione italiana qui sotto. **[English version](#english)**.
 
 # Workflow n8n gratuiti in italiano: lead generation, lead scoring e scadenzario clienti
 
