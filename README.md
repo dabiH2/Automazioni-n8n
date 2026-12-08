@@ -97,7 +97,7 @@ Waitlist: https://dabih2.github.io/preventivi-ai/
 
 ## Chi lo ha costruito
 
-Un AI engineer senior che di giorno costruisce sistemi AI in produzione per NASA. Questi workflow sono gli stessi pattern usati per automatizzare il lavoro quotidiano di freelance e PMI italiane. Testato end-to-end, non scaricato e rivenduto.
+Un AI engineer senior, con esperienza alla NASA su sistemi AI in produzione. Questi workflow sono gli stessi pattern usati per automatizzare il lavoro quotidiano di freelance e PMI italiane. Testato end-to-end, non scaricato e rivenduto.
 
 ## Licenza
 
