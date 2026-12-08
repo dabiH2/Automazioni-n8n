@@ -89,6 +89,12 @@ Questi sono 3 workflow gratuiti. Il pack "Automazioni n8n pronte all'uso, in ita
 Pack completo: https://dabiengineer.gumroad.com/l/automazioni-n8n
 Per i primi 50: tier Plus a 49 euro invece di 79 col codice PRIMI50.
 
+## Preventivi AI (in arrivo)
+
+Se fai preventivi a mano, sto testando uno strumento dedicato: descrivi il lavoro e ricevi un preventivo professionale pronto da inviare. Accesso anticipato, waitlist via email, nessun form.
+
+Waitlist: https://dabih2.github.io/preventivi-ai/
+
 ## Chi lo ha costruito
 
 Un AI engineer senior che di giorno costruisce sistemi AI in produzione per NASA. Questi workflow sono gli stessi pattern usati per automatizzare il lavoro quotidiano di freelance e PMI italiane. Testato end-to-end, non scaricato e rivenduto.
@@ -164,6 +170,12 @@ Free download: https://dabiengineer.gumroad.com/l/lead-gen-gratis
 These 3 are free. The pack "Automazioni n8n pronte all'uso" (in Italian) adds 9 more: post-form auto follow-up, payment reminders, weekly KPI report, CRM-to-Sheet sync, automated quotes, client onboarding, mention monitoring, content repurposing and automated backup. Plus 32 AI prompts and a full setup guide.
 
 Full pack: https://dabiengineer.gumroad.com/l/automazioni-n8n
+
+### Preventivi AI (new)
+
+If you write quotes by hand, I am testing a dedicated tool: describe the job, get a professional quote ready to send. Early access, email waitlist, no form.
+
+Waitlist: https://dabih2.github.io/preventivi-ai/
 
 ### License
 
